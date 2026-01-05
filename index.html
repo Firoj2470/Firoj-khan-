@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TAJ Sales & Service</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f5f5f5;
+}
+header{
+  background:#b30000;
+  color:white;
+  padding:15px;
+  text-align:center;
+}
+nav{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  background:#222;
+}
+nav button{
+  background:none;
+  border:none;
+  color:white;
+  padding:12px 20px;
+  cursor:pointer;
+  font-size:16px;
+}
+nav button:hover{
+  background:#b30000;
+}
+section{
+  display:none;
+  padding:20px;
+}
+.active{
+  display:block;
+}
+.card{
+  background:white;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  max-width:900px;
+  margin:auto;
+}
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:10px;
+}
+.service{
+  background:#eee;
+  padding:10px;
+  border-radius:6px;
+}
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:10px 18px;
+  background:green;
+  color:white;
+  text-decoration:none;
+  border-radius:5px;
+}
+.call{background:#007bff;}
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:10px;
+  margin-top:20px;
+}
+iframe{
+  width:100%;
+  height:300px;
+  border:0;
+  border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>TAJ Sales & Service</h1>
+  <p>TV • Fridge • AC • Washing Machine Repair</p>
+</header>
+
+<nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('contact')">Contact</button>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+  <div class="card">
+    <h2>Welcome to TAJ Sales & Service</h2>
+    <p>
+      We provide reliable repair & sales services for all home appliances.
+      Experienced technicians & fast service guaranteed.
+    </p>
+
+    <h3>Our Services</h3>
+    <div class="services">
+      <div class="service">LED / LCD TV Repair</div>
+      <div class="service">Fridge Repair</div>
+      <div class="service">AC Installation & Repair</div>
+      <div class="service">Washing Machine Repair</div>
+      <div class="service">Mixer, Iron, Fan</div>
+      <div class="service">Gas Cooker, Oven, Toaster</div>
+      <div class="service">House Wiring</div>
+    </div>
+
+    <a class="btn call" href="tel:9967899339">📞 Call Now</a>
+    <a class="btn" href="https://wa.me/919967899339">💬 WhatsApp</a>
+  </div>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact">
+  <div class="card">
+    <h2>Contact Details</h2>
+
+    <p><strong>Owner:</strong> M.H. Khan</p>
+    <p><strong>Phone:</strong> 9699361541 / 9967899339</p>
+    <p><strong>Address:</strong><br>
+      Shop No.1, Yasmeen Apartment,<br>
+      Kadar Palace, Near Nausheen Plaza,<br>
+      Kausa, Thane – 400612
+    </p>
+
+    <h3>Our Location</h3>
+    <iframe 
+      src="https://www.google.com/maps?q=Kausa%20Thane%20400612&output=embed">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  © 2026 TAJ Sales & Service | All Rights Reserved
+</footer>
+
+<script>
+function showPage(page){
+  document.querySelectorAll("section").forEach(sec=>{
+    sec.classList.remove("active");
+  });
+  document.getElementById(page).classList.add("active");
+}
+</script>
+
+</body>
+</html>
